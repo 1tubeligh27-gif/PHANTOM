@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='portfolio.css') }}">
+</head>
+<body>
+    <header>
+        <h1>ABHI KSHETRI AKA CAPJACK</h1>
+        <p>Welcome, {{ username }}! <a href="/portfolio?logout=1" style="color:white">Log out</a></p>
+    </header>
+    <main class="card">
+        <section>
+            <h2>About Me </h2>
+            <div class="content">
+                    I am a 17-year-old student studying in Grade 11.
+    I am a beginner learning basic coding and developing my skills to become a software engineer.
+                
+
+            </div>
+        </section>
+        <section>
+            <h2>Projects</h2>
+            <div class="content">
+                <p>Here are some of the projects I've worked on:</p>
+                <ul>
+                    <li>Project 1: This is my first project</li>
+                    
+                </ul>
+            </div>
+        </section>
+        <section>
+            <h2>Contact</h2>
+            <div class="content">
+                <p>Feel free to reach out to me!</p>
+                <ul>
+                    <li>Email: <a href="mailto:kshetriabhi122@email.com">kshetriabhi122@email.com</a></li>
+                    <li>LinkedIn: <a href="https://www.linkedin.com/in/abhi-kshetri-347942434/" target="_blank">linkedin.com/in/abhi-kshetri-347942434/</a></li>
+                    <li>GitHub: <a href="https://github.com/1tubeligh27-gif" target="_blank">github.com/1tubeligh27-gif</a></li>
+                </ul>
+            </div>
+        </section>
+        <section>
+            <h2>Education</h2>
+            <div class="content">
+                <p>Currently, I am a Grade 11 student at Divya College, studying under a merit-based Kathmandu Metropolitan City scholarship. I deeply appreciate this opportunity to pursue my higher secondary education at such a supportive institution.
+
+                </p>
+            </div>
+        </section>
+        <section>
+            <h2>Skills</h2>
+            <div class="content">
+                <p>Here are some of the skills I have acquired:</p>
+                <ul>
+                    <li> BASIC Python</li>
+                    <li>HTML/CSS</li>
+                    <li>BASIC C </li>
+                </ul>
+            </div>
+        </section>
+    </main>
+    
+</body>
+</html>
