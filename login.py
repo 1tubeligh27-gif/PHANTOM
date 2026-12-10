@@ -3,7 +3,7 @@ from flask import Flask, render_template, request, redirect, url_for,session
 from werkzeug.security import generate_password_hash, check_password_hash
 
 app = Flask(__name__)
-app.secret_key = 'CAPJACKEY&HOLLYWOODVAMPIRES'
+
 
 conn = sqlite3.connect('users.db')
 conn.execute('''
