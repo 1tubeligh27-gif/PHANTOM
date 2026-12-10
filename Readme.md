@@ -16,3 +16,27 @@ A personal portfolio website built with **Flask** and **SQLite**. Visitors creat
 - SQLite
 - HTML + CSS (Jinja2 templates)
 
+
+
+
+## 🚀 Getting Started
+
+1. **Clone the repository:**
+   ```bash
+   git clone https://github.com
+   cd PHANTOM
+   ```
+
+2. **Install dependencies:**
+   ```bash
+   pip install flask
+   ```
+
+3. **Run the app:**
+   ```bash
+   python login.py
+   ```
+
+4. **Open in your browser:**
+   Visit `http://127.0.0.1:5000`
+
